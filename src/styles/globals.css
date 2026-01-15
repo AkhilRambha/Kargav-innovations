@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00E5FF;
+  --color-secondary: #6C63FF;
+  --color-accent: #2ecc71;
+  --color-dark: #050505;
+  --color-dark-lighter: #0a0a0a;
+
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-outfit), system-ui, sans-serif;
+}
+
+@layer utilities {
+  .glass-card {
+    @apply backdrop-blur-xl bg-white/5 border border-white/10 shadow-2xl;
+  }
+
+  .glass-nav {
+    @apply backdrop-blur-md bg-dark/70 border-b border-white/5;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-linear-to-r from-primary via-secondary to-accent;
+  }
+
+  .hero-glow {
+    background: radial-gradient(circle at center, rgba(108, 99, 255, 0.15) 0%, rgba(5, 5, 5, 0) 70%);
+  }
+
+  .text-outline-white {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+    color: transparent;
+  }
+
+  .text-outline-primary {
+    -webkit-text-stroke: 1px var(--color-primary);
+    color: transparent;
+  }
+}
+
+body {
+  @apply bg-dark text-white font-sans antialiased overflow-x-hidden selection:bg-primary selection:text-black;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-white/20 rounded-full hover:bg-white/40 transition-colors;
+}
