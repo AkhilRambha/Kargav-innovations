@@ -4,12 +4,7 @@ import { FiTarget, FiEye } from "react-icons/fi";
 import Approach from "./Approach";
 
 const leadership = [
-    {
-        name: "Kedarinadh Kanithi",
-        role: "CEO",
-        bio: "Visionary leader driving innovation and strategic growth.",
-        image: "/images/ceo.jpg" // Placeholder
-    },
+    
     {
         name: "Aditya Kumar Lotti",
         role: "CTO",
@@ -172,3 +167,4 @@ const About = () => {
     );
 };
 export default About;
+
